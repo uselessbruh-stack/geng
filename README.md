@@ -2,6 +2,8 @@
 
 A comprehensive full-stack web application for generating synthetic medical data, managing patient information, and conducting medical literature reviews. This platform combines advanced AI models with intuitive user interfaces to support medical research and AI development.
 
+![Medical AI Data Generation Platform preview](./preview.png)
+
 ## 🌟 Features
 
 ### 🔬 Synthetic Medical Data Generation
